@@ -1,0 +1,23 @@
+[project]
+name = "record-alchemy-contracts"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/record-alchemy-contracts/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.record-alchemy-contracts]
+path = "contracts/record-alchemy-contracts.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
